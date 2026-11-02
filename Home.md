@@ -1,7 +1,7 @@
 # WheellyCam Architecture
 
 ## 1. Application Description
-WheellyCam is a real-time asynchronous computer vision server for robotic control. It acquires raw video feeds from a remote device via **HTTP**, isolates ArUco markers or QR codes using **OpenCV**, and publishes the calculated spatial coordinates back to the network via **MQTT** telemetry.
+WheellyCam is a real-time asynchronous computer vision server for robotic control. It acquires raw video feeds from a remote device via **HTTP**, isolates ArUco markers using **OpenCV**, and publishes the calculated spatial coordinates back to the network via **MQTT** telemetry.
 
 ```mermaid
 graph TD
